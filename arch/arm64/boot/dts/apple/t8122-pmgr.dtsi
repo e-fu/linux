@@ -1120,6 +1120,7 @@
 		power-domains = <&ps_venc_me0>;
 	};
 
+	/* These states serve only the ANE. */
 	ps_ane_mpm: power-controller@c000 {
 		compatible = "apple,t8122-pmgr-pwrstate", "apple,t8103-pmgr-pwrstate";
 		reg = <0xc000 4>;
